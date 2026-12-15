@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.1",
-  "versionCode": 10001,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.1/Enigma-v1.0.1.apk",
-  "apkSha256": "8c1a592dc940b6f17e01598705003e2ea456c5310821e17ed2c8756ac77eb0f3",
-  "apkSize": 1895757,
-  "notes": "Arreglada la aguja de las horas de los relojes, que se salía de la esfera al cambiar la hora."
+  "versionName": "1.0.2",
+  "versionCode": 10002,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.2/Enigma-v1.0.2.apk",
+  "apkSha256": "dfdc3a1e531c6a67d90bd5d042e814c89eb8a194124eafb263e38d83bf6acfd3",
+  "apkSize": 1897794,
+  "notes": "La partida se guarda también en una copia de seguridad interna, para no perderla nunca. Los avisos salen arriba y no tapan los botones. Las flechas para girar las cajas quedan a la misma altura. El reloj de los puzles ya no se mueve al cambiar la hora."
 }
