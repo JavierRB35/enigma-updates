@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.4",
+  "versionCode": 10004,
+  "apkSha256": "52a16f34be8b732cf933ae6f58a75b53dcd249231cf69b3d16ddef1e960498b9",
+  "notes": "Candados de números: al girar una rueda ya no parece que se muevan las demás, y la rueda que tocas se ilumina."
+}
