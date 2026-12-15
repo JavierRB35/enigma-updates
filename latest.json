@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.16",
-  "versionCode": 10016,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.16/Enigma-v1.0.16.apk",
-  "apkSha256": "7350bc25f26330afdcd16127ce69a19238c2cb7bbca70583a69e0578431beef6",
-  "apkSize": 2448594,
-  "notes": "Tele: cada clic en un candado mueve un solo número. Tele: con el ratón ya no se gira la vista sin querer al hacer clic. Tele: con las flechas del mando te mueves por botones y objetos, y con OK los pulsas."
+  "versionName": "1.0.17",
+  "versionCode": 10017,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.17/Enigma-v1.0.17.apk",
+  "apkSha256": "854da2e0bb02edcb8f5a59a27790356791968c2541b355e3e3bb00dcac0221d6",
+  "apkSize": 2448634,
+  "notes": "Tele: si el ratón manda también la tecla OK, el clic ya no pulsa dos botones a la vez."
 }
