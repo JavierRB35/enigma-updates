@@ -1,6 +1,0 @@
-{
-  "versionName": "1.0.5",
-  "versionCode": 10005,
-  "apkSha256": "0ed7aa9ede45899dfa1bd724bca7459348cd4b02ed70077b6ba8b1131ce4182e",
-  "notes": "Giros entre vistas más suaves: en tablets modestas la vista se desliza sin saltos ni pantallazos en blanco. Los símbolos de las lámparas apagadas (radio del detective, relojero, interruptores) ahora se ven claros. El texto de la placa trasera del relojero ya cabe en la placa."
-}

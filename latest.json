@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.4",
-  "versionCode": 10004,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.4/Enigma-v1.0.4.apk",
-  "apkSha256": "52a16f34be8b732cf933ae6f58a75b53dcd249231cf69b3d16ddef1e960498b9",
-  "apkSize": 1899026,
-  "notes": "Candados de números: al girar una rueda ya no parece que se muevan las demás, y la rueda que tocas se ilumina."
+  "versionName": "1.0.5",
+  "versionCode": 10005,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.5/Enigma-v1.0.5.apk",
+  "apkSha256": "0ed7aa9ede45899dfa1bd724bca7459348cd4b02ed70077b6ba8b1131ce4182e",
+  "apkSize": 1899506,
+  "notes": "Giros entre vistas más suaves: en tablets modestas la vista se desliza sin saltos ni pantallazos en blanco. Los símbolos de las lámparas apagadas (radio del detective, relojero, interruptores) ahora se ven claros. El texto de la placa trasera del relojero ya cabe en la placa."
 }
