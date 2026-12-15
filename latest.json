@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.15",
-  "versionCode": 10015,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.15/Enigma-v1.0.15.apk",
-  "apkSha256": "054d814a939b535c1ccb8240c6a5ea24e6d50bb0adccb0fa95007b1a5a852a8a",
-  "apkSize": 2447778,
-  "notes": "Enigma aparece en el menú de aplicaciones de Google TV y Android TV, con su propio cartel. En la tele se juega con un ratón."
+  "versionName": "1.0.16",
+  "versionCode": 10016,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.16/Enigma-v1.0.16.apk",
+  "apkSha256": "7350bc25f26330afdcd16127ce69a19238c2cb7bbca70583a69e0578431beef6",
+  "apkSize": 2448594,
+  "notes": "Tele: cada clic en un candado mueve un solo número. Tele: con el ratón ya no se gira la vista sin querer al hacer clic. Tele: con las flechas del mando te mueves por botones y objetos, y con OK los pulsas."
 }
