@@ -1,6 +1,0 @@
-{
-  "versionName": "1.0.13",
-  "versionCode": 10013,
-  "apkSha256": "61804f1bcfc54b88a23290d86ec5732b743815818ec587e2f1852f52fb93a081",
-  "notes": "Cada escena tiene su propia luz y los materiales se ven más reales. Señales de lo que se puede tocar, que puedes poner en No, Sutil o Claro desde Ajustes."
-}

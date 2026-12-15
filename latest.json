@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.12",
-  "versionCode": 10012,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.12/Enigma-v1.0.12.apk",
-  "apkSha256": "89d416c4785fa5731ced8b46e82cab08020413fa49f1c93a9e4a5ce850c6d205",
-  "apkSize": 2368254,
-  "notes": "Nueva portada al abrir el juego: el cofre de Enigma, con su título y su autor."
+  "versionName": "1.0.13",
+  "versionCode": 10013,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.13/Enigma-v1.0.13.apk",
+  "apkSha256": "61804f1bcfc54b88a23290d86ec5732b743815818ec587e2f1852f52fb93a081",
+  "apkSize": 2371594,
+  "notes": "Cada escena tiene su propia luz y los materiales se ven más reales. Señales de lo que se puede tocar, que puedes poner en No, Sutil o Claro desde Ajustes."
 }
