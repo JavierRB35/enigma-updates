@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.11",
+  "versionCode": 10011,
+  "apkSha256": "0f16209a8d4d341f9f879fb2d53ae6d4b33606afd66843c892fc3feb527462b3",
+  "notes": "Los giros vuelven a ser siempre en 3D, también en tablets modestas, y ya no saltan al poco de llegar a una vista."
+}
