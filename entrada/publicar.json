@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.16",
+  "versionCode": 10016,
+  "apkSha256": "7350bc25f26330afdcd16127ce69a19238c2cb7bbca70583a69e0578431beef6",
+  "notes": "Tele: cada clic en un candado mueve un solo número. Tele: con el ratón ya no se gira la vista sin querer al hacer clic. Tele: con las flechas del mando te mueves por botones y objetos, y con OK los pulsas."
+}
