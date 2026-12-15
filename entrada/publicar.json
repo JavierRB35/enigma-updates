@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.9",
+  "versionCode": 10009,
+  "apkSha256": "f93172e75af1c2d4e96a65116840d25bb0d2214ac5af5626ae82912d64e6bbea",
+  "notes": "Los giros en 3D están listos antes: ya no hace falta esperar unos segundos en cada vista para que el giro sea fluido."
+}
