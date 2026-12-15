@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.11",
-  "versionCode": 10011,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.11/Enigma-v1.0.11.apk",
-  "apkSha256": "0f16209a8d4d341f9f879fb2d53ae6d4b33606afd66843c892fc3feb527462b3",
-  "apkSize": 1903810,
-  "notes": "Los giros vuelven a ser siempre en 3D, también en tablets modestas, y ya no saltan al poco de llegar a una vista."
+  "versionName": "1.0.12",
+  "versionCode": 10012,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.12/Enigma-v1.0.12.apk",
+  "apkSha256": "89d416c4785fa5731ced8b46e82cab08020413fa49f1c93a9e4a5ce850c6d205",
+  "apkSize": 2368254,
+  "notes": "Nueva portada al abrir el juego: el cofre de Enigma, con su título y su autor."
 }
