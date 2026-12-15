@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.7",
-  "versionCode": 10007,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.7/Enigma-v1.0.7.apk",
-  "apkSha256": "d4c0bb3f6abd9543b52fb96718429deb52bb352bd099d319efba202bab7376cd",
-  "apkSize": 1902026,
-  "notes": "El primer giro al entrar en una aventura también es en 3D. La introducción de cada aventura sale solo la primera vez."
+  "versionName": "1.0.8",
+  "versionCode": 10008,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.8/Enigma-v1.0.8.apk",
+  "apkSha256": "54025896ac699d51783067ca8b296d2af9b7aa189a8bbbd2653524c7687ebd95",
+  "apkSize": 1903458,
+  "notes": "Ahora también puedes girar deslizando el dedo: la vista gira siguiendo tu dedo y los bordes con algo que ver brillan. Los botones siguen ahí."
 }
