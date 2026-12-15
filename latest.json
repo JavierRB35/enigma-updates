@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.9",
-  "versionCode": 10009,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.9/Enigma-v1.0.9.apk",
-  "apkSha256": "f93172e75af1c2d4e96a65116840d25bb0d2214ac5af5626ae82912d64e6bbea",
-  "apkSize": 1903450,
-  "notes": "Los giros en 3D están listos antes: ya no hace falta esperar unos segundos en cada vista para que el giro sea fluido."
+  "versionName": "1.0.10",
+  "versionCode": 10010,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.10/Enigma-v1.0.10.apk",
+  "apkSha256": "af5bc618c74e731b583989d648e5cc5ab91c4b151ab94229e575a2292b49a735",
+  "apkSize": 1903890,
+  "notes": "Los giros empiezan en cuanto tocas el botón, sin esperar. El rebote al deslizar hacia un lado sin salida es suave."
 }
