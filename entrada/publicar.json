@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.10",
+  "versionCode": 10010,
+  "apkSha256": "af5bc618c74e731b583989d648e5cc5ab91c4b151ab94229e575a2292b49a735",
+  "notes": "Los giros empiezan en cuanto tocas el botón, sin esperar. El rebote al deslizar hacia un lado sin salida es suave."
+}
