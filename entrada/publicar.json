@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.2",
+  "versionCode": 10002,
+  "apkSha256": "dfdc3a1e531c6a67d90bd5d042e814c89eb8a194124eafb263e38d83bf6acfd3",
+  "notes": "La partida se guarda también en una copia de seguridad interna, para no perderla nunca. Los avisos salen arriba y no tapan los botones. Las flechas para girar las cajas quedan a la misma altura. El reloj de los puzles ya no se mueve al cambiar la hora."
+}
