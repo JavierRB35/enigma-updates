@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.6",
+  "versionCode": 10006,
+  "apkSha256": "6707561a9c48dbb1df9b2b7089f2c0bff071a1c097887c2126171831aa314987",
+  "notes": "Vuelven los giros en 3D, ahora fluidos también en tablets modestas: durante el giro se mueven dos fotos fijas de las vistas en lugar del dibujo vivo."
+}
