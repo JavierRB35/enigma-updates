@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.3",
+  "versionCode": 10003,
+  "apkSha256": "c6f243dfd1561d3106f307ff5da810f7dc403d7a860c0e8f953265ba61f35225",
+  "notes": "Los símbolos que salían blancos sobre fondos claros (el mapa del tesoro pirata, las lámparas del relojero…) ahora se ven oscuros y nítidos. Las lámparas apagadas muestran mejor su símbolo. Nuevo: las cajas y las habitaciones giran con un efecto de profundidad al cambiar de vista."
+}
