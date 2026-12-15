@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.14",
-  "versionCode": 10014,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.14/Enigma-v1.0.14.apk",
-  "apkSha256": "a24aaeb664697335eaeb517d07f6808a33c0caecdb0e6128befba231bedf40da",
-  "apkSize": 2372470,
-  "notes": "Los giros en 3D son fluidos desde el primer momento en las vistas que ya has visitado alguna vez, también al volver a abrir el juego."
+  "versionName": "1.0.15",
+  "versionCode": 10015,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.15/Enigma-v1.0.15.apk",
+  "apkSha256": "054d814a939b535c1ccb8240c6a5ea24e6d50bb0adccb0fa95007b1a5a852a8a",
+  "apkSize": 2447778,
+  "notes": "Enigma aparece en el menú de aplicaciones de Google TV y Android TV, con su propio cartel. En la tele se juega con un ratón."
 }
