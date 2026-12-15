@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.1",
+  "versionCode": 10001,
+  "apkSha256": "8c1a592dc940b6f17e01598705003e2ea456c5310821e17ed2c8756ac77eb0f3",
+  "notes": "Arreglada la aguja de las horas de los relojes, que se salía de la esfera al cambiar la hora."
+}
