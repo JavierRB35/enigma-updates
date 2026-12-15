@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.5",
-  "versionCode": 10005,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.5/Enigma-v1.0.5.apk",
-  "apkSha256": "0ed7aa9ede45899dfa1bd724bca7459348cd4b02ed70077b6ba8b1131ce4182e",
-  "apkSize": 1899506,
-  "notes": "Giros entre vistas más suaves: en tablets modestas la vista se desliza sin saltos ni pantallazos en blanco. Los símbolos de las lámparas apagadas (radio del detective, relojero, interruptores) ahora se ven claros. El texto de la placa trasera del relojero ya cabe en la placa."
+  "versionName": "1.0.6",
+  "versionCode": 10006,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.6/Enigma-v1.0.6.apk",
+  "apkSha256": "6707561a9c48dbb1df9b2b7089f2c0bff071a1c097887c2126171831aa314987",
+  "apkSize": 1901882,
+  "notes": "Vuelven los giros en 3D, ahora fluidos también en tablets modestas: durante el giro se mueven dos fotos fijas de las vistas en lugar del dibujo vivo."
 }
