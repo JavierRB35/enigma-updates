@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.25",
-  "versionCode": 10025,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.25/Enigma-v1.0.25.apk",
-  "apkSha256": "523b06725ae03cdd215e24e52a0cee69c17ee915560df53f7dcf0d3bd133ea7b",
-  "apkSize": 2650466,
-  "notes": "«Borrar todo el progreso» ya no es definitivo: se guarda una copia y en Ajustes aparece «Recuperar la partida anterior». En la tele: al abrir Ayuda, Inventario o Diario con el mando el foco entra en el panel y al cerrarlo vuelve a su botón; la línea en cursiva de las tarjetas se lee entera."
+  "versionName": "1.0.26",
+  "versionCode": 10026,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.26/Enigma-v1.0.26.apk",
+  "apkSha256": "b12a6ae260dd2b3ba8125010d55f47fc01ed13e01ef6908e80a2c277b05d266e",
+  "apkSize": 2650610,
+  "notes": "En la tele: un OK de más en las pistas ya no salta el acertijo; las tarjetas de cada fila quedan alineadas; el foco del mando ya no se pierde en un panel cerrado; y en Ajustes se ve entero el último apartado."
 }
