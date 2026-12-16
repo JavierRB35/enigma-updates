@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.23",
-  "versionCode": 10023,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.23/Enigma-v1.0.23.apk",
-  "apkSha256": "06766715a74548cde68c52493db82c2f9ea3e90979f5041d56e019a4a7e8a113",
-  "apkSize": 2649942,
-  "notes": "Duelo: si nadie ha resuelto nada, la partida es empate de verdad, también cuando se termina antes de tiempo (antes salía primero el equipo que había jugado). En la tele, el nombre de las flechas de girar a los lados ya no tapa el título de la aventura."
+  "versionName": "1.0.24",
+  "versionCode": 10024,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.24/Enigma-v1.0.24.apk",
+  "apkSha256": "b454bcd346bc51436faab61abc438ab6fc871a22731339fb5a7f95a4e49b1b6c",
+  "apkSize": 2649962,
+  "notes": "En la tele: el recuadro de la zona enfocada se ve siempre, también después de usar el ratón; en el inicio, la flecha derecha desde «Duelo por turnos» ya no salta a «Salir»; y los subtítulos de las listas ya no se cortan con puntos suspensivos."
 }
