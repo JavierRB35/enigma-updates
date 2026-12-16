@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas.tv",
-  "versionName": "1.0.19",
-  "versionCode": 10019,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.19/Enigma-TV-v1.0.19.apk",
-  "apkSha256": "99fa5781fd6379d845043cb6a46c1e9d4698f47bec771e4cf6dc9db295d1b16d",
-  "apkSize": 2516734,
-  "notes": "Once aventuras nuevas, de muy fáciles a muy difíciles, con una lata de Navidad. En la tele llega el «Duelo por turnos»: de 2 a 6 equipos, cada uno con su color y su símbolo, juegan la misma sala por turnos de 2, 3 o 5 minutos con un reloj de ajedrez. Cada equipo tiene su propia copia de la sala, las pistas y los fallos suman tiempo, y al final sale la clasificación con revancha. Si se cierra la app, el duelo se recupera en pausa. En las listas se ve la duración de cada aventura y se puede filtrar por dificultad. En el menú principal hay un botón «Salir» para cerrar la app (la partida queda guardada). En la tele las portadas se ven siempre enteras."
+  "versionName": "1.0.20",
+  "versionCode": 10020,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.20/Enigma-TV-v1.0.20.apk",
+  "apkSha256": "e62f70e0f13f2e1d7d60ae10a44c73743dc595dea141c82fc851d33fadfd3d09",
+  "apkSize": 2566034,
+  "notes": "Once aventuras más (ya son 22 nuevas) y diez puzles sueltos con ruedas. En el duelo, al continuar una partida guardada se respeta el tiempo que ya llevaba el turno, y el reloj no corre mientras la pausa está abierta. Volver atrás deprisa ya no deja la pantalla en blanco."
 }

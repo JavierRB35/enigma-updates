@@ -1,7 +1,0 @@
-{
-  "versionName": "1.0.20",
-  "versionCode": 10020,
-  "apkSha256": "0d026308bff7ae45710ba0b2acfdc8588a909f5f37eae3ce9d7873be1996e27e",
-  "notes": "Once aventuras más (ya son 22 nuevas) y diez puzles sueltos con ruedas. En el duelo, al continuar una partida guardada se respeta el tiempo que ya llevaba el turno, y el reloj no corre mientras la pausa está abierta. Volver atrás deprisa ya no deja la pantalla en blanco.",
-  "tvApkSha256": "e62f70e0f13f2e1d7d60ae10a44c73743dc595dea141c82fc851d33fadfd3d09"
-}
