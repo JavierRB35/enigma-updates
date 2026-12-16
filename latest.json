@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.17",
-  "versionCode": 10017,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.17/Enigma-v1.0.17.apk",
-  "apkSha256": "854da2e0bb02edcb8f5a59a27790356791968c2541b355e3e3bb00dcac0221d6",
-  "apkSize": 2448634,
-  "notes": "Tele: si el ratón manda también la tecla OK, el clic ya no pulsa dos botones a la vez."
+  "versionName": "1.0.18",
+  "versionCode": 10018,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.18/Enigma-v1.0.18.apk",
+  "apkSha256": "b7871d1f857f153d0ee7f9d005ad515ee97d1b0cb5bbc5812123e87e7d561478",
+  "apkSize": 2447910,
+  "notes": "Llega Enigma TV, una versión aparte para la tele: la escena se pinta una vez y se queda quieta, así va fluida en la caja Xiaomi. Los giros se mantienen y, en vez de estrellas que parpadean, se ilumina un recuadro al pasar el ratón o con las flechas del mando. La versión de tablet no cambia."
 }

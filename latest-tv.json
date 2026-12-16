@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "packageName": "app.enigma.cajas.tv",
+  "versionName": "1.0.18",
+  "versionCode": 10018,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.18/Enigma-TV-v1.0.18.apk",
+  "apkSha256": "31cd74b7045dbc287b282cdeb8129d369f070907b50de9d1e8e4c052ea635aed",
+  "apkSize": 2448422,
+  "notes": "Llega Enigma TV, una versión aparte para la tele: la escena se pinta una vez y se queda quieta, así va fluida en la caja Xiaomi. Los giros se mantienen y, en vez de estrellas que parpadean, se ilumina un recuadro al pasar el ratón o con las flechas del mando. La versión de tablet no cambia."
+}
