@@ -1,0 +1,7 @@
+{
+  "versionName": "1.0.24",
+  "versionCode": 10024,
+  "apkSha256": "b454bcd346bc51436faab61abc438ab6fc871a22731339fb5a7f95a4e49b1b6c",
+  "notes": "En la tele: el recuadro de la zona enfocada se ve siempre, también después de usar el ratón; en el inicio, la flecha derecha desde «Duelo por turnos» ya no salta a «Salir»; y los subtítulos de las listas ya no se cortan con puntos suspensivos.",
+  "tvApkSha256": "3c2e8edb7ca3641d43823a48a6ac7b3960066e9d8e113cd64b360d10af308c09"
+}
