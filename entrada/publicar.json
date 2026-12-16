@@ -1,0 +1,7 @@
+{
+  "versionName": "1.0.23",
+  "versionCode": 10023,
+  "apkSha256": "06766715a74548cde68c52493db82c2f9ea3e90979f5041d56e019a4a7e8a113",
+  "notes": "Duelo: si nadie ha resuelto nada, la partida es empate de verdad, también cuando se termina antes de tiempo (antes salía primero el equipo que había jugado). En la tele, el nombre de las flechas de girar a los lados ya no tapa el título de la aventura.",
+  "tvApkSha256": "411091165eff2b90f9a36accdf24d87049302521e7e4542645b2ea92e1b44e5c"
+}
