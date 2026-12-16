@@ -1,6 +1,7 @@
 name: Publicar versión
-# Se lanza cuando llega una APK firmada a entrada/. Crea el lanzamiento vX.Y.Z con la APK,
-# actualiza latest.json (lo que lee el juego para avisar de novedades) y vacía entrada/.
+# Se lanza cuando llegan APK firmadas a entrada/. Crea el lanzamiento vX.Y.Z con la APK de tablet
+# (y la de Enigma TV si viene), actualiza latest.json y latest-tv.json (lo que lee cada app para
+# avisar de novedades) y vacía entrada/.
 on:
   push:
     branches: [main]
@@ -31,11 +32,27 @@ jobs:
           [ "$CODE" -gt "$PREV" ] || { echo "La versión $VER ($CODE) no supera la publicada ($PREV)"; exit 1; }
           jq -r .notes entrada/publicar.json > /tmp/notas.txt
           printf '\n\nSHA-256: %s\n' "$SHA" >> /tmp/notas.txt
-          gh release create "v$VER" "$APK" --title "Enigma $VER" --notes-file /tmp/notas.txt --latest
+          TVSHA=$(jq -r '.tvApkSha256 // empty' entrada/publicar.json)
+          TVFILE="Enigma-TV-v$VER.apk"
+          ASSETS=("$APK")
+          if [ -n "$TVSHA" ]; then
+            [ -f "entrada/$TVFILE" ] || { echo "Falta entrada/$TVFILE"; exit 1; }
+            echo "$TVSHA  entrada/$TVFILE" | sha256sum -c -
+            printf 'Enigma TV SHA-256: %s\n' "$TVSHA" >> /tmp/notas.txt
+            ASSETS+=("entrada/$TVFILE")
+          fi
+          gh release create "v$VER" "${ASSETS[@]}" --title "Enigma $VER" --notes-file /tmp/notas.txt --latest
           jq --arg url "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VER/$FILE" \
              --argjson size "$(stat -c %s "$APK")" \
              '{schemaVersion:1, packageName:"app.enigma.cajas", versionName, versionCode, apkUrl:$url, apkSha256, apkSize:$size, notes}' \
              entrada/publicar.json > latest.json
+          if [ -n "$TVSHA" ]; then
+            jq --arg url "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VER/$TVFILE" \
+               --argjson size "$(stat -c %s "entrada/$TVFILE")" \
+               '{schemaVersion:1, packageName:"app.enigma.cajas.tv", versionName, versionCode, apkUrl:$url, apkSha256:.tvApkSha256, apkSize:$size, notes}' \
+               entrada/publicar.json > latest-tv.json
+            git add latest-tv.json
+          fi
           git rm -rq entrada
           git add latest.json
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Enigma $VER publicada"
