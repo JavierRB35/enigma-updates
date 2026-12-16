@@ -1,7 +1,0 @@
-{
-  "versionName": "1.0.25",
-  "versionCode": 10025,
-  "apkSha256": "523b06725ae03cdd215e24e52a0cee69c17ee915560df53f7dcf0d3bd133ea7b",
-  "notes": "«Borrar todo el progreso» ya no es definitivo: se guarda una copia y en Ajustes aparece «Recuperar la partida anterior». En la tele: al abrir Ayuda, Inventario o Diario con el mando el foco entra en el panel y al cerrarlo vuelve a su botón; la línea en cursiva de las tarjetas se lee entera.",
-  "tvApkSha256": "7736d5da09027472c5c7b65b904c324fd72851dd60da438a1d6c25e924ea78be"
-}
