@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas.tv",
-  "versionName": "1.0.22",
-  "versionCode": 10022,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.22/Enigma-TV-v1.0.22.apk",
-  "apkSha256": "238297293ad2664621e420c474c678f43fab5283eb7b31a9705f507d06f64f0c",
-  "apkSize": 2658510,
-  "notes": "Duelo por sorteo: los jugadores solo eligen la dificultad, los equipos, el turno y cuántas partidas. La caja o la habitación la sortea el juego: es la misma para todos, cada equipo con sus propias soluciones, y no se repite dentro de la serie. Si en una partida nadie resuelve nada, es empate. Las aventuras de nivel 4 y 5 ya tienen también sus 6 versiones para el duelo. En la tele: al salir de una caja el foco vuelve a su tarjeta, y los giros ya no se congelan un instante cuando la vista de al lado aún no estaba preparada."
+  "versionName": "1.0.23",
+  "versionCode": 10023,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.23/Enigma-TV-v1.0.23.apk",
+  "apkSha256": "411091165eff2b90f9a36accdf24d87049302521e7e4542645b2ea92e1b44e5c",
+  "apkSize": 2658518,
+  "notes": "Duelo: si nadie ha resuelto nada, la partida es empate de verdad, también cuando se termina antes de tiempo (antes salía primero el equipo que había jugado). En la tele, el nombre de las flechas de girar a los lados ya no tapa el título de la aventura."
 }
