@@ -1,0 +1,7 @@
+{
+  "versionName": "1.0.21",
+  "versionCode": 10021,
+  "apkSha256": "5f58387a1ab101a3654c90cea8a5a38a4cb7ded1eb1808454af9c8b9c3e33795",
+  "notes": "Duelo sin copiar: en la mayoría de cajas y habitaciones cada equipo recibe la misma sala con otras soluciones (otros códigos, palabras, pesos y símbolos), así que mirar lo que hizo el equipo anterior no sirve. Las series de 1, 3 o 5 partidas recuerdan lo que ya ha salido para no repetirlo. En la tele: el mando nunca pierde el foco, los puzles caben sin desplazar, los avisos van abajo, las galerías y la clasificación se recorren con las flechas, y el texto grande se ve entero. Arreglos: una partida de duelo retomada empieza en pausa y se guarda sola cada pocos segundos; un equipo que no ha jugado ya no puede ganar; las salas que solo has abierto ya no aparecen como «En curso».",
+  "tvApkSha256": "f1df1614ec9f8b393febeabb0b1a8696441212af3410f7e09d80e40be3a92dc9"
+}
