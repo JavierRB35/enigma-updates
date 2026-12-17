@@ -1,7 +1,0 @@
-{
-  "versionName": "1.0.27",
-  "versionCode": 10027,
-  "apkSha256": "55f8a1ff34759e3b6d0fdaf146a0ca1f40128041ec6c438c6a114d4decee31c0",
-  "notes": "Enigma TV: el móvil ya sirve de mando. En Ajustes, «Conectar un móvil»: se escanea un código y se toca en el móvil como si fuera la tele (o con flechas). En el duelo, cada equipo puede unir su móvil: solo manda el equipo que juega y sus pistas se leen en su móvil, sin que las vean los rivales.",
-  "tvApkSha256": "da2f4abdad15d0f6ba5524112bf248c92317c4cb3a6a9fc71c4e8fdd66e46a91"
-}

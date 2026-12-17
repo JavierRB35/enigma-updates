@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.26",
-  "versionCode": 10026,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.26/Enigma-v1.0.26.apk",
-  "apkSha256": "b12a6ae260dd2b3ba8125010d55f47fc01ed13e01ef6908e80a2c277b05d266e",
-  "apkSize": 2650610,
-  "notes": "En la tele: un OK de más en las pistas ya no salta el acertijo; las tarjetas de cada fila quedan alineadas; el foco del mando ya no se pierde en un panel cerrado; y en Ajustes se ve entero el último apartado."
+  "versionName": "1.0.27",
+  "versionCode": 10027,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.27/Enigma-v1.0.27.apk",
+  "apkSha256": "55f8a1ff34759e3b6d0fdaf146a0ca1f40128041ec6c438c6a114d4decee31c0",
+  "apkSize": 2666022,
+  "notes": "Enigma TV: el móvil ya sirve de mando. En Ajustes, «Conectar un móvil»: se escanea un código y se toca en el móvil como si fuera la tele (o con flechas). En el duelo, cada equipo puede unir su móvil: solo manda el equipo que juega y sus pistas se leen en su móvil, sin que las vean los rivales."
 }
