@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas",
-  "versionName": "1.0.29",
-  "versionCode": 10029,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.29/Enigma-v1.0.29.apk",
-  "apkSha256": "f7db77a06331acc47ac485e204dc912ff8bd571ab2457523761f73a37e29b5ab",
-  "apkSize": 2666350,
-  "notes": "Mando con el móvil: arrastrar el dedo solo lleva la marca, ya no pulsa nada; para pulsar hay que dar un toque corto. En la tele, en Ajustes ya no se salta «Actualizar» al bajar con el mando, y si Android no deja instalar la actualización, la app lo explica."
+  "versionName": "1.0.30",
+  "versionCode": 10030,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.30/Enigma-v1.0.30.apk",
+  "apkSha256": "c3dec814a93e70bdbb5ab0848f3490ed37a5080abb32148a3c447de7530e5309",
+  "apkSize": 2666694,
+  "notes": "En los acertijos de cables y de engranajes, las zonas para tocar son más grandes y no se pisan entre sí, y se ve mejor cuál está elegida."
 }
