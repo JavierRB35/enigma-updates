@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "app.enigma.cajas.tv",
-  "versionName": "1.0.27",
-  "versionCode": 10027,
-  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.27/Enigma-TV-v1.0.27.apk",
-  "apkSha256": "da2f4abdad15d0f6ba5524112bf248c92317c4cb3a6a9fc71c4e8fdd66e46a91",
-  "apkSize": 2944055,
-  "notes": "Enigma TV: el móvil ya sirve de mando. En Ajustes, «Conectar un móvil»: se escanea un código y se toca en el móvil como si fuera la tele (o con flechas). En el duelo, cada equipo puede unir su móvil: solo manda el equipo que juega y sus pistas se leen en su móvil, sin que las vean los rivales."
+  "versionName": "1.0.29",
+  "versionCode": 10029,
+  "apkUrl": "https://github.com/JavierRB35/enigma-updates/releases/download/v1.0.29/Enigma-TV-v1.0.29.apk",
+  "apkSha256": "494752796c55b0187b785699166354ed6878037e445f887671cf5650374a8dd7",
+  "apkSize": 2944567,
+  "notes": "Mando con el móvil: arrastrar el dedo solo lleva la marca, ya no pulsa nada; para pulsar hay que dar un toque corto. En la tele, en Ajustes ya no se salta «Actualizar» al bajar con el mando, y si Android no deja instalar la actualización, la app lo explica."
 }
