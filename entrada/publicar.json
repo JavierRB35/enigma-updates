@@ -1,0 +1,7 @@
+{
+  "versionName": "1.0.29",
+  "versionCode": 10029,
+  "apkSha256": "f7db77a06331acc47ac485e204dc912ff8bd571ab2457523761f73a37e29b5ab",
+  "notes": "Mando con el móvil: arrastrar el dedo solo lleva la marca, ya no pulsa nada; para pulsar hay que dar un toque corto. En la tele, en Ajustes ya no se salta «Actualizar» al bajar con el mando, y si Android no deja instalar la actualización, la app lo explica.",
+  "tvApkSha256": "494752796c55b0187b785699166354ed6878037e445f887671cf5650374a8dd7"
+}
