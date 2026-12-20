@@ -1,0 +1,7 @@
+{
+  "versionName": "1.0.32",
+  "versionCode": 10032,
+  "apkSha256": "56025de7a2d6e5f285c50a8000ac19d9db50c4d6c37edbbc0b307f5952af9b45",
+  "notes": "Mando para TV con panel más amplio, botón Seleccionar, flechas y ajustes de velocidad, toque y vibración. El cursor se atenúa durante la partida y conserva su posición tras girar con dos dedos.",
+  "tvApkSha256": "fe9168cb8a141cb936ff94afd0db5cc89cde6935264d950da8bc7ffbbe82c985"
+}
